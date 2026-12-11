@@ -1,7 +1,5 @@
 # Pipeline CDC: PostgreSQL → Debezium → Kafka → Spark → Delta Lake (Bronze/Silver/Gold) + Airflow
 
-Dựng theo tài liệu `Huong_dan_dung_pipeline_CDC.docx`. Mọi mật khẩu nằm trong `.env` (không commit file này).
-
 | Thành phần | Image / phiên bản | Cổng |
 |---|---|---|
 | PostgreSQL (máy chính) | 18.7, DB `bank_source` | 5432 |
