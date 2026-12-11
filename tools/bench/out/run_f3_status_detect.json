@@ -1,0 +1,37 @@
+{
+  "run_id": "4f28dc890095",
+  "run_at": "2026-12-10 18:37:33.393654+00:00",
+  "status": "FAIL",
+  "is_full": true,
+  "src": 37672,
+  "silver": 37672,
+  "src_amount": "94292670000.00",
+  "silver_amount": "94292670000.00",
+  "diff_count": 2,
+  "in_flight": 0,
+  "ledger_balanced": true,
+  "late_new": 0,
+  "breaker": "OPEN",
+  "diff_types": {
+    "STATUS_MISMATCH": 2
+  },
+  "diff_keys": [
+    "TXC4A17D85578F4B7B",
+    "TX6A557BF5961049E6"
+  ],
+  "injected": 2,
+  "detected": 2,
+  "false_alarms": 0,
+  "fault": {
+    "label": "f3_status",
+    "mode": "status",
+    "cutoff": "2026-12-10 18:26:54.227000+00:00",
+    "at": "2026-12-10T18:37:21.056002+00:00",
+    "table": "transactions",
+    "keys": [
+      "TXC4A17D85578F4B7B",
+      "TX6A557BF5961049E6"
+    ],
+    "expected_diff": "STATUS_MISMATCH"
+  }
+}

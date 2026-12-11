@@ -1,0 +1,37 @@
+{
+  "label": "before_load30",
+  "at": "2026-12-10T17:14:45.920177+00:00",
+  "bronze_transactions": 17952,
+  "bronze_ledger_entries": 11372,
+  "bronze_accounts": 11572,
+  "silver_transfer": 5984,
+  "silver_transfer_amount": "15026400000.0",
+  "silver_transfer_by_status": {
+    "SUCCESS": 5686,
+    "FAILED": 298
+  },
+  "silver_ledger": 11372,
+  "silver_account": 200,
+  "source_transfer": 5984,
+  "source_transfer_amount": "15026400000.0",
+  "source_ledger": 11372,
+  "source_account": 200,
+  "watermark_max_commit": "2026-12-10 17:14:26+00:00",
+  "breaker": "CLOSED",
+  "last_run": {
+    "run_at": "2026-12-10 17:10:05.011975+00:00",
+    "cutoff": "2026-12-10 16:59:52.219000+00:00",
+    "status": "PASS",
+    "transfer_src_count": "0",
+    "transfer_silver_count": "0",
+    "diff_count": "0",
+    "in_flight_count": "0",
+    "message": "0 sai lech; 0 ban ghi dang bay; 0 ban ghi bi cach ly"
+  },
+  "gold_version": 3,
+  "gold_txn_count": 598,
+  "gold_total_amount": "1462420000.0",
+  "gold_ledger_imbalance": "0.0",
+  "late_records": 0,
+  "quarantine": 0
+}

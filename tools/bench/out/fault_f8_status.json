@@ -1,0 +1,13 @@
+{
+  "label": "f8_status",
+  "mode": "status",
+  "cutoff": "2026-12-10 18:34:19.964000+00:00",
+  "at": "2026-12-10T18:44:52.611425+00:00",
+  "table": "transactions",
+  "keys": [
+    "TXC92D4E52EE0D4D71",
+    "TX4780B96E86FD4C9C",
+    "TX4C2B1E6BF3534969"
+  ],
+  "expected_diff": "STATUS_MISMATCH"
+}

@@ -1,0 +1,20 @@
+{
+  "runs_total": 46,
+  "pass": 33,
+  "fail": 13,
+  "full_runs": 23,
+  "fail_unexplained": 1,
+  "fail_by_cause": {
+    "f5_ledger": 2,
+    "lateB": 1,
+    "f1_delete": 1,
+    "f2_amount": 1,
+    "f3_status": 1,
+    "f4_compensate": 1,
+    "f6_delete": 1,
+    "f7_amount": 1,
+    "f8_status": 1,
+    "f9_compensate": 1,
+    "f10_ledger": 1
+  }
+}

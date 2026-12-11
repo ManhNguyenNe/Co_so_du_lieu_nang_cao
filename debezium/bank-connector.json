@@ -1,0 +1,33 @@
+{
+  "name": "bank-source",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "tasks.max": "1",
+    "database.hostname": "host.docker.internal",
+    "database.port": "5432",
+    "database.user": "cdc_user",
+    "database.password": "${env:CDC_DB_PASSWORD}",
+    "database.dbname": "bank_source",
+    "topic.prefix": "bank",
+    "plugin.name": "pgoutput",
+    "slot.name": "bank_cdc_slot",
+    "publication.name": "dbz_pub",
+    "publication.autocreate.mode": "disabled",
+    "table.include.list": "public.accounts,public.transactions,public.ledger_entries,public.debezium_heartbeat",
+    "snapshot.mode": "initial",
+    "decimal.handling.mode": "string",
+    "time.precision.mode": "adaptive_time_microseconds",
+    "tombstones.on.delete": "false",
+    "heartbeat.interval.ms": "10000",
+    "topic.heartbeat.prefix": "__debezium-heartbeat",
+    "topic.creation.default.partitions": "3",
+    "topic.creation.default.replication.factor": "1",
+    "topic.creation.default.cleanup.policy": "delete",
+    "topic.creation.default.retention.ms": "604800000",
+    "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "key.converter.schemas.enable": "false",
+    "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "value.converter.schemas.enable": "false",
+    "heartbeat.action.query": "INSERT INTO public.debezium_heartbeat (id, ts) VALUES (1, now()) ON CONFLICT (id) DO UPDATE SET ts = EXCLUDED.ts"
+  }
+}

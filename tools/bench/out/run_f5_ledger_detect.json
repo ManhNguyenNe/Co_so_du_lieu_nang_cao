@@ -1,0 +1,37 @@
+{
+  "run_id": "9d82a22a04ca",
+  "run_at": "2026-12-10 18:40:10.849957+00:00",
+  "status": "FAIL",
+  "is_full": true,
+  "src": 38582,
+  "silver": 38582,
+  "src_amount": "96624640000.00",
+  "silver_amount": "96624640000.00",
+  "diff_count": 2,
+  "in_flight": 0,
+  "ledger_balanced": false,
+  "late_new": 0,
+  "breaker": "OPEN",
+  "diff_types": {
+    "LEDGER_TOTAL_MISMATCH": 1,
+    "LEDGER_IMBALANCE": 1
+  },
+  "diff_keys": [
+    "2026-12-10/C",
+    "2026-12-10"
+  ],
+  "injected": 1,
+  "detected": 1,
+  "false_alarms": 0,
+  "fault": {
+    "label": "f5_ledger",
+    "mode": "ledger",
+    "cutoff": "2026-12-10 18:29:56.494000+00:00",
+    "at": "2026-12-10T18:40:02.805496+00:00",
+    "table": "ledger_entries",
+    "keys": [
+      23982
+    ],
+    "expected_diff": "LEDGER_TOTAL_MISMATCH"
+  }
+}

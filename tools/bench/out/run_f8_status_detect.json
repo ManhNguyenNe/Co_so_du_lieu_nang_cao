@@ -1,0 +1,33 @@
+{
+  "run_id": "f148c4e14588",
+  "run_at": "2026-12-10 18:45:10.377459+00:00",
+  "status": "PASS",
+  "is_full": false,
+  "src": 0,
+  "silver": 0,
+  "src_amount": "0.00",
+  "silver_amount": "0.00",
+  "diff_count": 0,
+  "in_flight": 0,
+  "ledger_balanced": true,
+  "late_new": 0,
+  "breaker": "OPEN",
+  "diff_types": {},
+  "diff_keys": [],
+  "injected": 3,
+  "detected": 0,
+  "false_alarms": 0,
+  "fault": {
+    "label": "f8_status",
+    "mode": "status",
+    "cutoff": "2026-12-10 18:34:19.964000+00:00",
+    "at": "2026-12-10T18:44:52.611425+00:00",
+    "table": "transactions",
+    "keys": [
+      "TXC92D4E52EE0D4D71",
+      "TX4780B96E86FD4C9C",
+      "TX4C2B1E6BF3534969"
+    ],
+    "expected_diff": "STATUS_MISMATCH"
+  }
+}

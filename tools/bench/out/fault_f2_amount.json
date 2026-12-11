@@ -1,0 +1,25 @@
+{
+  "label": "f2_amount",
+  "mode": "amount",
+  "cutoff": "2026-12-10 18:25:23.107000+00:00",
+  "at": "2026-12-10T18:35:59.732256+00:00",
+  "table": "transactions",
+  "keys": [
+    "TX223BFE9618484FA0",
+    "TX877D00DF000445E2"
+  ],
+  "changes": [
+    {
+      "key": "TX223BFE9618484FA0",
+      "old": "4360000.00",
+      "new": "5360000.00"
+    },
+    {
+      "key": "TX877D00DF000445E2",
+      "old": "3760000.00",
+      "new": "4760000.00"
+    }
+  ],
+  "sum_delta": "2000000",
+  "expected_diff": "AMOUNT_MISMATCH"
+}

@@ -1,0 +1,11 @@
+{
+  "label": "f5_ledger",
+  "mode": "ledger",
+  "cutoff": "2026-12-10 18:29:56.494000+00:00",
+  "at": "2026-12-10T18:40:02.805496+00:00",
+  "table": "ledger_entries",
+  "keys": [
+    23982
+  ],
+  "expected_diff": "LEDGER_TOTAL_MISMATCH"
+}

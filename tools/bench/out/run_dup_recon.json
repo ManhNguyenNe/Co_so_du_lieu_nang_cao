@@ -1,0 +1,17 @@
+{
+  "run_id": "ee76734775d0",
+  "run_at": "2026-12-10 18:06:44.473124+00:00",
+  "status": "PASS",
+  "is_full": true,
+  "src": 30119,
+  "silver": 30119,
+  "src_amount": "75658780000.00",
+  "silver_amount": "75658780000.00",
+  "diff_count": 0,
+  "in_flight": 106,
+  "ledger_balanced": true,
+  "late_new": 200,
+  "breaker": "CLOSED",
+  "diff_types": {},
+  "diff_keys": []
+}

@@ -1,0 +1,24 @@
+# Bi mat
+.env
+
+# File Office tam
+~$*
+
+# Du lieu xuat / ket qua tho lon (sinh lai duoc bang experiments/*.sh)
+exports/
+tools/bench/out/*.csv
+!tools/bench/out/rto.csv
+!tools/bench/out/task_durations.csv
+tools/bench/out/replay_*.txt
+experiments/results/stats_*.csv
+experiments/results/*.out
+
+# Python
+__pycache__/
+*.pyc
+
+# Bao cao va hinh anh (chi giu o may, khong dua len GitHub)
+bao_cao/
+experiments/screens/
+*.png
+*.docx

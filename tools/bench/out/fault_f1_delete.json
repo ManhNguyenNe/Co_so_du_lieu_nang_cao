@@ -1,0 +1,13 @@
+{
+  "label": "f1_delete",
+  "mode": "delete",
+  "cutoff": "2026-12-10 18:24:22.350000+00:00",
+  "at": "2026-12-10T18:34:35.188358+00:00",
+  "table": "transactions",
+  "keys": [
+    "TX11B126C3584147EA",
+    "TXCC4DD1621BE34BCC",
+    "TX7E747D4F73C9442C"
+  ],
+  "expected_diff": "MISSING_IN_SILVER"
+}

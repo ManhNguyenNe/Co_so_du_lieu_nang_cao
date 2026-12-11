@@ -1,0 +1,6 @@
+# Override chi dung cho thuc nghiem danh doi hieu nang - chi phi: doi chu ky micro-batch cua Spark.
+#   STREAM_TRIGGER="10 seconds" docker compose -f docker-compose.yml -f experiments/compose.trigger.yml up -d --no-deps spark
+services:
+  spark:
+    environment:
+      STREAM_TRIGGER: ${STREAM_TRIGGER:-30 seconds}

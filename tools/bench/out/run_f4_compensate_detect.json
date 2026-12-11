@@ -1,0 +1,50 @@
+{
+  "run_id": "dcbbdb2f8aaf",
+  "run_at": "2026-12-10 18:38:54.878222+00:00",
+  "status": "FAIL",
+  "is_full": true,
+  "src": 38127,
+  "silver": 38127,
+  "src_amount": "95467370000.00",
+  "silver_amount": "95467370000.00",
+  "diff_count": 2,
+  "in_flight": 0,
+  "ledger_balanced": true,
+  "late_new": 0,
+  "breaker": "OPEN",
+  "diff_types": {
+    "AMOUNT_MISMATCH": 2
+  },
+  "diff_keys": [
+    "TX86D04486D1A849D1",
+    "TX3A6F73B8A39546AE"
+  ],
+  "injected": 2,
+  "detected": 2,
+  "false_alarms": 0,
+  "fault": {
+    "label": "f4_compensate",
+    "mode": "compensate",
+    "cutoff": "2026-12-10 18:28:25.369000+00:00",
+    "at": "2026-12-10T18:38:42.793153+00:00",
+    "table": "transactions",
+    "keys": [
+      "TX86D04486D1A849D1",
+      "TX3A6F73B8A39546AE"
+    ],
+    "changes": [
+      {
+        "key": "TX86D04486D1A849D1",
+        "old": "1660000.00",
+        "new": "2660000.00"
+      },
+      {
+        "key": "TX3A6F73B8A39546AE",
+        "old": "1300000.00",
+        "new": "300000.00"
+      }
+    ],
+    "sum_delta": "0",
+    "expected_diff": "AMOUNT_MISMATCH"
+  }
+}

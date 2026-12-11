@@ -1,0 +1,12 @@
+{
+  "label": "f3_status",
+  "mode": "status",
+  "cutoff": "2026-12-10 18:26:54.227000+00:00",
+  "at": "2026-12-10T18:37:21.056002+00:00",
+  "table": "transactions",
+  "keys": [
+    "TXC4A17D85578F4B7B",
+    "TX6A557BF5961049E6"
+  ],
+  "expected_diff": "STATUS_MISMATCH"
+}

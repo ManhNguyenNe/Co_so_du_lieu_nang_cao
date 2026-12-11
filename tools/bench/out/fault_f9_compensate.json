@@ -1,0 +1,25 @@
+{
+  "label": "f9_compensate",
+  "mode": "compensate",
+  "cutoff": "2026-12-10 18:35:51.121000+00:00",
+  "at": "2026-12-10T18:46:11.589653+00:00",
+  "table": "transactions",
+  "keys": [
+    "TXC9E66EB7847D4FEA",
+    "TXAE4EA01EB4E84A8F"
+  ],
+  "changes": [
+    {
+      "key": "TXC9E66EB7847D4FEA",
+      "old": "1050000.00",
+      "new": "2050000.00"
+    },
+    {
+      "key": "TXAE4EA01EB4E84A8F",
+      "old": "1170000.00",
+      "new": "170000.00"
+    }
+  ],
+  "sum_delta": "0",
+  "expected_diff": "AMOUNT_MISMATCH"
+}

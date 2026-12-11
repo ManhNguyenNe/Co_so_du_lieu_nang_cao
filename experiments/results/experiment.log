@@ -1,0 +1,82 @@
+[17:04:13] == baseline: 15 giao dich/giay trong 300s
+[17:09:15] generator: Xong: {'SUCCESS': 4260, 'FAILED': 226}
+[17:10:29] baseline xong (2026-12-10T17:04:15 -> 2026-12-10T17:09:15)
+[17:10:29] == load5: 5 giao dich/giay trong 180s
+[17:13:30] generator: Xong: {'SUCCESS': 856, 'FAILED': 44}
+[17:14:45] load5 xong (2026-12-10T17:10:30 -> 2026-12-10T17:13:30)
+[17:14:45] == load30: 30 giao dich/giay trong 180s
+[17:17:46] generator: Xong: {'SUCCESS': 5073, 'FAILED': 258}
+[17:19:05] load30 xong (2026-12-10T17:14:46 -> 2026-12-10T17:17:46)
+[17:19:09] == trig10 30 60: STREAM_TRIGGER=10 30 60 seconds
+[17:19:55] == trig10: STREAM_TRIGGER=10 seconds
+[17:24:46] generator: Xong: {'SUCCESS': 2562, 'FAILED': 127}
+[17:25:29] trig10 xong: silver_commits=19 bronze_commits=19 files 1->18
+[17:25:29] == trig30: STREAM_TRIGGER=30 seconds
+[17:30:19] generator: Xong: {'SUCCESS': 2569, 'FAILED': 124}
+[17:31:46] trig30 xong: silver_commits=7 bronze_commits=7 files 1->8
+[17:31:46] == trig60: STREAM_TRIGGER=60 seconds
+[17:36:35] generator: Xong: {'SUCCESS': 2567, 'FAILED': 126}
+[17:39:00] trig60 xong: silver_commits=4 bronze_commits=4 files 1->5
+[17:39:18] Spark tro ve trigger 30 giay
+[17:39:18] == int_spark: kill spark sau 60s, dung 45s
+[17:40:22] da kill spark
+[17:41:07] da start lai spark
+[17:43:21] generator: Xong: {'SUCCESS': 3409, 'FAILED': 164}
+[17:44:42] == int_debezium: kill debezium sau 60s, dung 45s
+[17:45:44] da kill debezium
+[17:46:29] da start lai debezium
+[17:48:44] generator: Xong: {'SUCCESS': 3421, 'FAILED': 170}
+[17:50:04] == int_kafka: kill kafka sau 60s, dung 45s
+[17:51:06] da kill kafka
+[17:51:52] da start lai kafka
+[17:54:06] generator: Xong: {'SUCCESS': 3338, 'FAILED': 227}
+[17:55:24] == int_airflow
+[17:55:38] da kill airflow (dang chay doi soat)
+[17:56:23] da start lai airflow
+[17:56:36] airflow healthy sau 13s
+[18:00:28] == dup: bat dau
+[18:00:33] da phat lai dot A
+[18:01:51] da phat lai dot B
+[18:03:26] doi soat toan bo: manual__2026-12-10T18:03:10.446328+00:00 success
+[18:03:29] == dup: xong
+[18:03:29] == lateA: tre 180s
+[18:03:51] == dup: bat dau
+[18:03:59] da phat lai dot A
+[18:05:19] da phat lai dot B
+[18:06:56] doi soat toan bo: manual__2026-12-10T18:06:39.167734+00:00 success
+[18:06:58] == dup: xong
+[18:06:58] == lateA: tre 180s
+[18:08:02] giu lai 20 giao dich luc 2026-12-10T18:08:01
+[18:11:03] truoc khi giao lai: {'PASS': 1} gold_publish: 1
+[18:11:10] da giao lai luc 2026-12-10T18:11:10
+[18:13:20] generator: Xong: {'SUCCESS': 1801, 'FAILED': 98}
+[18:14:20] == lateB: tre 960s
+[18:15:24] giu lai 20 giao dich luc 2026-12-10T18:15:23
+[18:31:24] truoc khi giao lai: {'PASS': 2, 'FAIL': 1} gold_publish: 2
+[18:31:31] da giao lai luc 2026-12-10T18:31:31
+[18:33:42] generator: Xong: {'SUCCESS': 5475, 'FAILED': 320}
+[18:33:43] trang thai: "status": "FAIL" "breaker": "OPEN" 
+[18:33:55] doi soat sau khi du lieu tre ve: manual__2026-12-10T18:33:47.088928+00:00 success
+[18:34:09] HALF_OPEN: manual__2026-12-10T18:33:59.884208+00:00 success
+[18:34:28] doi soat lai: manual__2026-12-10T18:34:12.176324+00:00 success
+[18:34:31] == late: xong
+[18:34:32] == f1_delete
+[18:35:57] f1_delete: "status": "FAIL" "injected": 3 "detected": 3  -> "status": "PASS" "breaker": "CLOSED" 
+[18:35:57] == f2_amount
+[18:37:18] f2_amount: "status": "FAIL" "injected": 2 "detected": 2  -> "status": "PASS" "breaker": "CLOSED" 
+[18:37:18] == f3_status
+[18:38:40] f3_status: "status": "FAIL" "injected": 2 "detected": 2  -> "status": "PASS" "breaker": "CLOSED" 
+[18:38:40] == f4_compensate
+[18:39:59] f4_compensate: "status": "FAIL" "injected": 2 "detected": 2  -> "status": "PASS" "breaker": "CLOSED" 
+[18:39:59] == f5_ledger
+[18:41:24] f5_ledger: "status": "FAIL" "injected": 1 "detected": 1  -> "status": "PASS" "breaker": "CLOSED" 
+[18:41:24] == f6_delete
+[18:42:45] f6_delete: "status": "FAIL" "injected": 5 "detected": 5  -> "status": "PASS" "breaker": "CLOSED" 
+[18:42:45] == f7_amount
+[18:44:50] f7_amount: "status": "FAIL" "injected": 1 "detected": 1  -> "status": "PASS" "breaker": "CLOSED" 
+[18:44:50] == f8_status
+[18:46:09] f8_status: "status": "PASS" "injected": 3 "detected": 0  -> "status": "PASS" "breaker": "CLOSED" 
+[18:46:09] == f9_compensate
+[18:47:29] f9_compensate: "status": "FAIL" "injected": 2 "detected": 2  -> "status": "PASS" "breaker": "CLOSED" 
+[18:47:29] == f10_ledger
+[18:48:42] f10_ledger: "status": "FAIL" "injected": 2 "detected": 2  -> "status": "PASS" "breaker": "CLOSED" 

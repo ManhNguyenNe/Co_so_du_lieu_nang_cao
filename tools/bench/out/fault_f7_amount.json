@@ -1,0 +1,19 @@
+{
+  "label": "f7_amount",
+  "mode": "amount",
+  "cutoff": "2026-12-10 18:32:28.338000+00:00",
+  "at": "2026-12-10T18:42:47.692737+00:00",
+  "table": "transactions",
+  "keys": [
+    "TXE43F508A28F24B95"
+  ],
+  "changes": [
+    {
+      "key": "TXE43F508A28F24B95",
+      "old": "3800000.00",
+      "new": "4800000.00"
+    }
+  ],
+  "sum_delta": "1000000",
+  "expected_diff": "AMOUNT_MISMATCH"
+}

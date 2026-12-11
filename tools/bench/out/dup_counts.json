@@ -1,0 +1,14 @@
+{
+  "bronze_transactions_rows": 94982,
+  "bronze_transactions_dup": 1508,
+  "bronze_ledger_entries_rows": 59930,
+  "bronze_ledger_entries_dup": 738,
+  "bronze_accounts_rows": 60030,
+  "bronze_accounts_dup": 638,
+  "silver_fact_transfer_rows": 31158,
+  "silver_fact_transfer_dupkeys": 0,
+  "silver_fact_ledger_entry_rows": 59192,
+  "silver_fact_ledger_entry_dupkeys": 0,
+  "silver_dim_account_rows": 200,
+  "silver_dim_account_dupkeys": 0
+}

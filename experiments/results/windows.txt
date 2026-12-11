@@ -1,0 +1,6 @@
+baseline 2026-12-10T17:04:15 2026-12-10T17:09:15 15 300
+load5 2026-12-10T17:10:30 2026-12-10T17:13:30 5 180
+load30 2026-12-10T17:14:46 2026-12-10T17:17:46 30 180
+trig10 2026-12-10T17:21:45 2026-12-10T17:24:46 15 180 silver_commits=19 bronze_commits=19 silver_files_before=1 silver_files_after=18
+trig30 2026-12-10T17:27:18 2026-12-10T17:30:19 15 180 silver_commits=7 bronze_commits=7 silver_files_before=1 silver_files_after=8
+trig60 2026-12-10T17:33:34 2026-12-10T17:36:35 15 180 silver_commits=4 bronze_commits=4 silver_files_before=1 silver_files_after=5
